@@ -1,9 +1,9 @@
-# Installation Kanban.LeanLabs
+## Installation
 
 The easiest way to deploy Leanlabs Kanban board is to use fig. 
 Assuming you have installed [fig](http://www.fig.sh/) and [Docker](https://www.docker.com/).
 
-## 1. Symple usage
+### 1. Simple usage
 
 > git clone https://github.com/leanlabsio/kanban.git
 >
@@ -17,23 +17,23 @@ Main variables
 
 > GITLAB_HOST - Your Gitlab installation host, required
 >
-> KANBAN_SECRET_KEY - Token used to sign boards JSON Web Token
+> KANBAN_SECRET_KEY - Your Random secret key, used to generate jwt token, required
 >
-> GITLAB_API_TOKEN - Your Gitlab private API token, if defined used by default for all API requests
+> GITLAB_API_TOKEN - Your Gitlab private API token, Using for gitlab api request for all users
 
 **Then**
 
 > fig up -d
 
-## 2. Register App For GitLab OAuth
+### 2. Register App For GitLab OAuth
 
 Go to https://gitlab.com/profile/applications or you installation gitlab and register your application to get the application keys needed for OAuth.
 
 **Where**
 
-> Redirect url https://{your-host}/assets/html/user/views/oauth.html
+> Redirect url https://{your-kanban-installation-host}/assets/html/user/views/oauth.html
 
-## 3. Configure OAuth Environment
+### 3. Configure OAuth Environment
 
 Change default environment variables defined in fig.yml 
 
@@ -41,19 +41,17 @@ Change default environment variables defined in fig.yml
 > 
 > GITLAB_OAUTH_CLIENT_SECRET - Application Secret 
 
-## 4. Upgrading Kanban.leanlabs
+### 4. Upgrading Kanban.leanlabs
 
 For upgrading Kanban LeanLabs to last version
 
 > fig pull
 > fig up -d
 
-## 5. Basic Auth
+### 5. Basic Auth
 
-If you gitlab instance usage basic autorisation set variables 
+If you gitlab installation secured with basic authentication
 
 > GITLAB_BASIC_LOGIN - HTTP basic authentication login
 >
 > GITLAB_BASIC_PASSWORD -  HTTP basic authentication password
-
-> ## If your usage for Kanban.LeanLabs Basic authentication OAuth not working.
