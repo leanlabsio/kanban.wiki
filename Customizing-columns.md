@@ -12,7 +12,7 @@ Kanban Leanlabs relies on specially formatted labels in your project to work. Ka
 >
 > [Backlog] - column title
 
-Leanlabs board create default configuration labels
+Leanlabs board configuration by default creates labels
 
 > KB[stage][0][Backlog]
 >
