@@ -27,7 +27,7 @@ Main variables
 
 ### 2. Register App For GitLab OAuth
 
-Go to https://gitlab.com/profile/applications or you installation gitlab and register your application to get the application keys needed for OAuth.
+Go to https://gitlab.com/profile/applications or use the installed gitlab and create a new application to use OAuth authorization.
 
 **Where**
 
@@ -43,14 +43,14 @@ Change default environment variables defined in fig.yml
 
 ### 4. Upgrading Kanban.leanlabs
 
-For upgrading Kanban LeanLabs to last version
+For upgrading Kanban LeanLabs to the last version
 
 > fig pull
 > fig up -d
 
 ### 5. Basic Auth
 
-If you gitlab installation secured with basic authentication
+If your gitlab installation is secured with basic authentication
 
 > GITLAB_BASIC_LOGIN - HTTP basic authentication login
 >
