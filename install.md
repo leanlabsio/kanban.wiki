@@ -1,7 +1,7 @@
 ## Installation
 
-The easiest way to deploy Leanlabs Kanban board is to use fig. 
-Assuming you have installed [fig](http://www.fig.sh/) and [Docker](https://www.docker.com/).
+The easiest way to deploy Leanlabs Kanban board is to use fig: 
+assuming you have installed [fig](http://www.fig.sh/) and [Docker](https://www.docker.com/).
 
 ### 1. Simple usage
 
