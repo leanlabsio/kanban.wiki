@@ -27,7 +27,7 @@ Main variables
 
 ### 2. Register App For GitLab OAuth
 
-Go to https://gitlab.com/profile/applications or use the installed gitlab and create a new application to use OAuth authorization.
+Go to https://gitlab.com/profile/applications or use your installed gitlab and create a new application to use OAuth authorization.
 
 **Where**
 
