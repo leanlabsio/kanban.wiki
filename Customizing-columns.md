@@ -25,4 +25,3 @@ Leanlabs board configuration by default creates labels
 > KB[stage][4][Production]
 >
 > KB[stage][5][Ready]
-
