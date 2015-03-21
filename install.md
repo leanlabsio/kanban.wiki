@@ -31,7 +31,7 @@ Go to https://gitlab.com/profile/applications or use your installed gitlab and c
 
 **Where**
 
-> Redirect url https://{your-kanban-installation-host}/assets/html/user/views/oauth.html
+> Redirect url http://{your-kanban-installation-host}/assets/html/user/views/oauth.html
 
 ### 3. Configure OAuth Environment
 
