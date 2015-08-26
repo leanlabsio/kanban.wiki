@@ -5,6 +5,6 @@
 
 # FAQ
 
-1. [How to install Kanban.Leanlabs](install)
+1. [How to install Kanban.Leanlabs](Install)
 2. [How to customize column](Customizing-columns)
 
