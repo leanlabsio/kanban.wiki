@@ -6,5 +6,5 @@
 # FAQ
 
 1. [How to install Kanban.Leanlabs](https://github.com/leanlabsio/kanban/wiki/install)
-2. [How to customize column](https://github.com/leanlabsio/kanban/wiki/Customizing-columns)
+2. [How to customize column](Customizing-columns)
 
