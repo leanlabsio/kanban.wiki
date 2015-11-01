@@ -2,4 +2,4 @@
 
 [Installation](Installation)
 
-[Customize column](Customizing-columns)
+[Customize columns](Customizing-columns)
