@@ -1,6 +1,6 @@
 ## Customizing columns with GitLab labels
 
-Kanban Leanlabs relies on specially formatted labels in your project for it's work. Kanban Leanlabs labels use the following pattern.
+Kanban LeanLabs relies on specially formatted labels in your project for it's work. Kanban LeanLabs labels use the following pattern.
 
 > KB[stage][0][Backlog]
 
@@ -12,7 +12,7 @@ Kanban Leanlabs relies on specially formatted labels in your project for it's wo
 >
 > [Backlog] - column title
 
-Leanlabs board configuration by default creates labels
+LeanLabs board configuration by default creates labels
 
 > KB[stage][0][Backlog]
 >
