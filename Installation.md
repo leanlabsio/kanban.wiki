@@ -1,9 +1,9 @@
-## Installation
+## Installation with Docker
 
 The easiest way to deploy LeanLabs Kanban board is to use docker-compose. 
 Assuming you have installed [docker-compose](https://docs.docker.com/compose/) and [Docker](https://www.docker.com/).
 
-### 1. Installation with Docker
+### 1. Download
 
 > git clone https://gitlab.com/leanlabsio/kanban.git
 >
