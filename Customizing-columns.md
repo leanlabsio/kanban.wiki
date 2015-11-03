@@ -1,4 +1,4 @@
-## Customizing columns with GitLab labels
+## Customizing columns
 
 Kanban LeanLabs relies on specially formatted labels in your project for it's work. Kanban LeanLabs labels use the following pattern.
 
