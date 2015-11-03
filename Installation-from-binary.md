@@ -3,6 +3,7 @@
 ### 1. Download
 
 > [Mac OS amd64](https://github.com/leanlabsio/kanban)
+>
 > [Linux amd64](https://github.com/leanlabsio/kanban)
 
 #### 1.2 Install redis
