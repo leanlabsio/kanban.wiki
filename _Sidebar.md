@@ -2,10 +2,10 @@
 
 #### Installation
 
-[With docker](Installation)
+- [With docker](Installation)
 
-[From binary](Installation-from-binary)
+- [From binary](Installation-from-binary)
 
 #### Advanced
 
-[Customize columns](Customizing-columns)
+- [Customize columns](Customizing-columns)
