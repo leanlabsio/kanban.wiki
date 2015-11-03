@@ -2,9 +2,9 @@
 
 ### 1. Download
 
-> [Mac OS x86_64](https://github.com/leanlabsio/kanban/releases/download/1.4.1/kanban_x86_64_darwin)
->
 > [Linux x86_64](https://github.com/leanlabsio/kanban/releases/download/1.4.1/kanban_x86_64_linux)
+>
+> [MacOS x86_64](https://github.com/leanlabsio/kanban/releases/download/1.4.1/kanban_x86_64_darwin)
 
 #### 1.2 Install redis
 
@@ -18,7 +18,7 @@
 
 #### 1.4 Command line flags 
 
-List command line flags your may view run
+List available cli flags:
 
 > ./kanban server -h
 
