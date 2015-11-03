@@ -5,7 +5,7 @@
 
 # FAQ
 
-1. [How to install Kanban.Leanlabs](Installation)
+1. [How to install Kanban.Leanlabs with docker](Installation)
 1. [How to install Kanban.Leanlabs from binary](Installation-from-binary)
 2. [How to customize columns](Customizing-columns)
 
