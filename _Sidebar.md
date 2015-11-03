@@ -1,5 +1,3 @@
-- [Home](Home)
-
 #### Installation
 
 - [With docker](Installation)
